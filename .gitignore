@@ -12,3 +12,7 @@ tmp/
 
 # Local environment notes (not committed)
 CLAUDE.local.md
+
+# Dolt database files (added by bd init)
+.dolt/
+*.db
